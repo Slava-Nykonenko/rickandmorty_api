@@ -23,7 +23,7 @@ class Character(models.Model):
     gender = models.CharField(
         max_length=11, choices=GenderChoices, default=GenderChoices.FEMALE
     )
-    image = models.ImageField(upload_to="images/")
+    image = models.URLField()
 
     def __str__(self):
         return self.name
